@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ResumeSpark AI – Build Smarter. Apply Better.</title>
+    <meta
+      name="description"
+      content="Turn your education, projects, skills, and experience into a clear, well-structured professional resume with intelligent writing assistance and modern templates."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="ResumeSpark AI" />
+    <meta property="og:title" content="ResumeSpark AI – Build Smarter. Apply Better." />
+    <meta
+      property="og:description"
+      content="Create a professional resume for free with ResumeSpark AI. Built for students, freshers, job seekers, and career changers."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="ResumeSpark AI – Build Smarter. Apply Better." />
+    <meta
+      name="twitter:description"
+      content="Turn your skills, projects, and experience into a clear, structured resume with live preview and free PDF export."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "ResumeSpark AI",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "All",
+        "description": "AI-powered resume builder helping students, freshers, and job seekers create clear, well-structured resumes with live preview and free PDF download.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      }
+    </script>
+    <script>
+      try {
+        const storedTheme = localStorage.getItem('resumespark-theme');
+        if (storedTheme === 'dark' || (!storedTheme && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+          document.documentElement.classList.add('dark');
+        }
+      } catch (e) {}
+    </script>
+  </head>
+  <body class="bg-white text-[#101440] dark:bg-[#090B24] dark:text-slate-100 antialiased selection:bg-[#5438E6] selection:text-white">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+

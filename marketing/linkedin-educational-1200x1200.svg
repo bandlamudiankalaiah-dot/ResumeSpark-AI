@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" fill="none">
+  <rect width="1200" height="1200" fill="#EDEBFF"/>
+  <rect x="56" y="56" width="1088" height="1088" rx="36" fill="#FFFFFF" stroke="#D8D4FA" stroke-width="3"/>
+  <rect x="110" y="105" width="52" height="52" rx="14" fill="#101440"/>
+  <path d="M123 117C123 116.448 123.448 116 124 116H136L144 124V146C144 146.552 143.552 147 143 147H124C123.448 147 123 146.552 123 146V117Z" fill="#FFFFFF"/>
+  <path d="M146 112C146.4 117 148.6 119.2 153.6 119.6C148.6 120 146.4 122.2 146 127.2C145.6 122.2 143.4 120 138.4 119.6C143.4 119.2 145.6 117 146 112Z" fill="#A6F6DB"/>
+  <text x="180" y="142" fill="#101440" font-family="Manrope, Arial, sans-serif" font-size="30" font-weight="800">ResumeSpark AI</text>
+  <text x="895" y="140" fill="#5438E6" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700">CAREER GUIDE</text>
+  <text x="110" y="245" fill="#101440" font-family="Manrope, Arial, sans-serif" font-size="54" font-weight="800">5 Resume Mistakes</text>
+  <text x="110" y="312" fill="#5438E6" font-family="Manrope, Arial, sans-serif" font-size="54" font-weight="800">Freshers Should Avoid</text>
+  <rect x="110" y="365" width="980" height="118" rx="20" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="144" y="418" fill="#5438E6" font-family="Manrope, Arial, sans-serif" font-size="32" font-weight="800">01</text>
+  <text x="215" y="416" fill="#101440" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="700">Vague project lines like "Worked on a website"</text>
+  <text x="215" y="454" fill="#475569" font-family="Inter, Arial, sans-serif" font-size="22">Name the tools used and specific features you built.</text>
+  <rect x="110" y="505" width="980" height="118" rx="20" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="144" y="558" fill="#5438E6" font-family="Manrope, Arial, sans-serif" font-size="32" font-weight="800">02</text>
+  <text x="215" y="556" fill="#101440" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="700">Leaving an empty "Work Experience" block</text>
+  <text x="215" y="594" fill="#475569" font-family="Inter, Arial, sans-serif" font-size="22">Lead with education, academic projects, and skills instead.</text>
+  <rect x="110" y="645" width="980" height="118" rx="20" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="144" y="698" fill="#5438E6" font-family="Manrope, Arial, sans-serif" font-size="32" font-weight="800">03</text>
+  <text x="215" y="696" fill="#101440" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="700">Missing GitHub, LinkedIn, or portfolio links</text>
+  <text x="215" y="734" fill="#475569" font-family="Inter, Arial, sans-serif" font-size="22">Make it effortless for reviewers to verify your work.</text>
+  <rect x="110" y="785" width="980" height="118" rx="20" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="144" y="838" fill="#5438E6" font-family="Manrope, Arial, sans-serif" font-size="32" font-weight="800">04</text>
+  <text x="215" y="836" fill="#101440" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="700">Generic summaries with zero focus</text>
+  <text x="215" y="874" fill="#475569" font-family="Inter, Arial, sans-serif" font-size="22">State your target role and top 3–4 relevant tools clearly.</text>
+  <rect x="110" y="925" width="980" height="118" rx="20" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="144" y="978" fill="#5438E6" font-family="Manrope, Arial, sans-serif" font-size="32" font-weight="800">05</text>
+  <text x="215" y="976" fill="#101440" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="700">Cluttered layouts that bury key skills</text>
+  <text x="215" y="1014" fill="#475569" font-family="Inter, Arial, sans-serif" font-size="22">Use clean hierarchy and export a crisp, readable PDF.</text>
+  <text x="110" y="1100" fill="#5438E6" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="700">Build Smarter. Apply Better. · ResumeSpark AI</text>
+</svg>

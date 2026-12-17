@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080" fill="none">
+  <defs>
+    <linearGradient id="promoGrad" x1="0" y1="0" x2="1080" y2="1080" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5438E6"/>
+      <stop offset="100%" stop-color="#101440"/>
+    </linearGradient>
+  </defs>
+  <rect width="1080" height="1080" fill="url(#promoGrad)"/>
+  <circle cx="960" cy="140" r="240" fill="#A6F6DB" fill-opacity="0.16"/>
+  <circle cx="140" cy="960" r="260" fill="#EDEBFF" fill-opacity="0.1"/>
+  <text x="90" y="140" fill="#A6F6DB" font-family="Manrope, Arial, sans-serif" font-size="30" font-weight="800">ResumeSpark AI</text>
+  <text x="90" y="310" fill="#FFFFFF" font-family="Manrope, Arial, sans-serif" font-size="76" font-weight="800">Create Your Free</text>
+  <text x="90" y="400" fill="#A6F6DB" font-family="Manrope, Arial, sans-serif" font-size="76" font-weight="800">Resume Today</text>
+  <text x="90" y="485" fill="#EDEBFF" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="500">Guided steps · Live preview · Free PDF export</text>
+  <rect x="90" y="560" width="900" height="290" rx="28" fill="#FFFFFF"/>
+  <text x="135" y="630" fill="#101440" font-family="Manrope, Arial, sans-serif" font-size="30" font-weight="800">Built for Students, Freshers &amp; Job Seekers</text>
+  <text x="135" y="690" fill="#334155" font-family="Inter, Arial, sans-serif" font-size="25">✓ 6 Modern &amp; ATS-Friendly Templates</text>
+  <text x="135" y="740" fill="#334155" font-family="Inter, Arial, sans-serif" font-size="25">✓ AI Writing Assistant &amp; Completeness Checker</text>
+  <text x="135" y="790" fill="#334155" font-family="Inter, Arial, sans-serif" font-size="25">✓ No Credit Card Required</text>
+  <rect x="90" y="905" width="430" height="84" rx="20" fill="#A6F6DB"/>
+  <text x="138" y="958" fill="#101440" font-family="Manrope, Arial, sans-serif" font-size="28" font-weight="800">Build My Resume Free →</text>
+</svg>

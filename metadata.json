@@ -1,0 +1,6 @@
+{
+  "name": "ResumeSpark AI",
+  "description": "Build Smarter. Apply Better. An AI-powered resume builder helping students, freshers, and job seekers create clear, well-structured professional resumes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

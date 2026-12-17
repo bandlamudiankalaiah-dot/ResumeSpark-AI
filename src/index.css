@@ -1,0 +1,88 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --brand-navy: #101440;
+    --brand-purple: #5438e6;
+    --brand-mint: #a6f6db;
+    --brand-lavender: #edebff;
+    --font-display: 'Manrope', system-ui, sans-serif;
+    --font-sans: 'Inter', system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono-tabular {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@keyframes subtle-mesh-shift {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(1.5%, -1.5%, 0) scale(1.03);
+  }
+}
+
+.mesh-bg-light {
+  background-image:
+    radial-gradient(at 15% 15%, rgba(237, 235, 255, 0.95) 0px, transparent 55%),
+    radial-gradient(at 85% 20%, rgba(166, 246, 219, 0.35) 0px, transparent 50%),
+    radial-gradient(at 50% 85%, rgba(84, 56, 230, 0.08) 0px, transparent 55%);
+}
+
+.dark .mesh-bg-light {
+  background-image:
+    radial-gradient(at 15% 15%, rgba(84, 56, 230, 0.22) 0px, transparent 55%),
+    radial-gradient(at 85% 20%, rgba(166, 246, 219, 0.09) 0px, transparent 50%),
+    radial-gradient(at 50% 85%, rgba(16, 20, 64, 0.7) 0px, transparent 60%);
+}
+
+.animate-mesh-slow {
+  animation: subtle-mesh-shift 16s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-mesh-slow {
+    animation: none !important;
+  }
+  html {
+    scroll-behavior: auto !important;
+  }
+}
+
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 10mm;
+  }
+  body {
+    background: #ffffff !important;
+    color: #101440 !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-only-resume {
+    display: block !important;
+    position: static !important;
+    width: 100% !important;
+    max-width: none !important;
+    box-shadow: none !important;
+    border: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+}
